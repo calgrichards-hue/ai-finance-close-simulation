@@ -1,0 +1,45 @@
+label,month,difficulty,type,item,amount,handling
+FICTIONAL,2026-01,Easy,Error,Vendor bill recorded twice,3250.00,Reversed the duplicate
+FICTIONAL,2026-01,Easy,Error,"Laptop over the $2,500 threshold recorded as office supplies",3180.00,Moved to fixed assets
+FICTIONAL,2026-02,Easy,Error,"Two digits swapped when a bill was entered ($3,520 for $3,250)",270.00,Corrected to the amount paid
+FICTIONAL,2026-02,Medium,Error,Contractor worked 90.5 hours with no bill received,13575.00,Accrued the cost
+FICTIONAL,2026-02,Medium,Error,Client trip expenses marked as not billable,975.05,Moved to billable
+FICTIONAL,2026-03,Easy,Error,Annual software renewal expensed in one month,17325.00,Moved the unused months to prepaid
+FICTIONAL,2026-03,Medium,Error,AI usage for a client tagged as internal training,157.67,Moved to client cost
+FICTIONAL,2026-03,Hard,Error,Fixed-fee project shown as 100% complete on an old estimate,54492.54,"Recalculated on 1,340 hours"
+FICTIONAL,2026-04,Easy,Error,31 AI usage lines repeated in the export,192.60,Removed the repeats
+FICTIONAL,2026-04,Medium,Error,Partner distribution split in equal thirds instead of 40/30/30,6677.18,Recorded the amounts due between partners
+FICTIONAL,2026-04,Hard,Error,No specific reserve for a client in financial trouble,25839.80,"Raised the reserve to $42,825"
+FICTIONAL,2026-04,Hard,Look-alike,Rent payment not yet on the bank statement,15000.00,No entry: normal timing
+FICTIONAL,2026-05,Easy,Error,Invoice 36 hours short,7740.00,Billed the missing hours
+FICTIONAL,2026-05,Medium,Error,June client receipt recorded in May,70852.75,Moved to June
+FICTIONAL,2026-05,Hard,Error,Project system overstated hours worked (338.5 against 320),4177.42,Recalculated from timesheets
+FICTIONAL,2026-05,Hard,Look-alike,Client check not yet on the bank statement,51054.65,No entry: normal timing
+FICTIONAL,2026-06,Easy,Error,Law firm billed the same work under two invoice numbers,2350.00,Reversed the second bill
+FICTIONAL,2026-06,Medium,Error,Employer payroll tax charged on a partner,590.96,Recorded as due back
+FICTIONAL,2026-06,Hard,Error,"Fixed-fee project on an outdated estimate (620 hours, not 701)",11336.87,Recalculated on 701 hours
+FICTIONAL,2026-06,Hard,Look-alike,Client check received on the last day of the month,36000.00,No entry: normal timing
+FICTIONAL,2026-07,Medium,Error,Invoice left out a 10% contract discount,6808.37,Credited the client
+FICTIONAL,2026-07,Medium,Error,Prepaid AI credits recorded as an expense,15000.00,Moved to prepaid
+FICTIONAL,2026-07,Hard,Error,Unclaimed amount under a settlement's equal-treatment clause,3568.75,Claimed it and reserved it in full
+FICTIONAL,2026-07,Hard,Look-alike,"Two $1,200 recruiting bills that looked like duplicates",1200.00,No entry: two different candidates
+FICTIONAL,2026-08,Easy,Error,Contractor billed 97.5 hours against 79.5 approved,2700.00,Held the difference
+FICTIONAL,2026-08,Medium,Error,Retainer start moved to September,16000.00,Recorded no August revenue
+FICTIONAL,2026-08,Hard,Error,5% discount triggered partway through the month,504.25,Recorded revenue net of the discount
+FICTIONAL,2026-08,Medium,Look-alike,Client payment recalled and sent again,68083.75,No entry: the second payment was correct
+FICTIONAL,2026-09,Medium,Error,"Laptops recorded net of a trade-in, with the old ones still on the books",900.00,"Recorded full cost and removed $17,280 of old equipment"
+FICTIONAL,2026-09,Medium,Error,Vendor credit repeated an amount already held in August,2700.00,Reversed the double count
+FICTIONAL,2026-09,Hard,Error,"Hours above a client's $30,000 monthly cap",2071.25,Held revenue at the cap
+FICTIONAL,2026-09,Hard,Look-alike,One person's unusually high AI use,432.81,No entry: genuine client work
+FICTIONAL,2026-10,Medium,Error,Hours worked before the contract was signed,1567.50,Left out of revenue
+FICTIONAL,2026-10,Medium,Error,Airfare paid on the company card and also claimed as an expense,438.60,Recorded as due from the employee
+FICTIONAL,2026-10,Hard,Error,Milestone invoiced before the client accepted the work,34000.00,Held the invoice
+FICTIONAL,2026-10,Hard,Look-alike,Second check for the same bill,250.00,No entry: it replaced a stopped check
+FICTIONAL,2026-11,Medium,Error,Employee paid at a rate nobody had approved,221.15,Recorded as due back
+FICTIONAL,2026-11,Medium,Error,Event deposit paid with no vendor invoice,6800.00,Held as prepaid and requested the invoice
+FICTIONAL,2026-11,Hard,Error,Client hours logged as training,3278.75,Recorded the revenue
+FICTIONAL,2026-11,Hard,Look-alike,Hours logged on a company holiday,3600.00,No entry: the client had asked for the work
+FICTIONAL,2026-12,Medium,Error,2027 retainer invoiced at the old fee,4500.00,Reduced the invoice
+FICTIONAL,2026-12,Hard,Error,Wrong payroll tax rate on the last payroll,3107.26,"Found, and left as a December cost by my decision"
+FICTIONAL,2026-12,Hard,Error,Project shown as 100% complete with 18 hours left,3731.71,Recalculated at 95.61%
+FICTIONAL,2026-12,Hard,Look-alike,Client check received on December 31,36000.00,No entry: normal timing

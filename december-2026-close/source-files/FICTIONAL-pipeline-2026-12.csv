@@ -1,0 +1,35 @@
+opp_id,client_id,name,contract_type,stage,probability,est_value,est_start,notes
+OPP-001,C10,C10 renewal Jul-Dec 2026,RET,won,1.00,108000.00,2026-07-01,Renewal signed Apr 21; started Jul 1 as C10-R1
+OPP-002,C02,C02 extension Apr-Sep 2026 (labor-model roll-out),T&M,won,1.00,240000.00,2026-04-01,"Started Apr 1 as C02-R1. 387,000 in fees agreed for April to September. Agreement ended Sep 30; see OPP-019 for further work"
+OPP-003,NEW-001,Harborline Freight - network diagnostic,FF,won,1.00,160000.00,2026-06-08,"Started Jun 8 as C13, fixed fee 160,000. Project complete; last milestone paid Nov 5"
+OPP-004,C04,C04 phase 2 FP&A implementation,T&M,won,1.00,300000.00,2026-05-04,"Started May 4 as C04-R1, standard rates with the 10% contract discount, up to 300,000. Agreement ended Oct 31; OPP-021 followed"
+OPP-005,NEW-002,Quillfeather Publishing - pricing redesign,FF,lost,0.00,120000.00,2026-04-06,Client chose to run the redesign in-house (Mar 27)
+OPP-006,C12,C12 extension Mar-Jun 2026,T&M,lost,0.00,48000.00,2026-03-02,SOW ended Feb 27; no further work. Restructuring closed Jul 24. Balance under the settlement paid by wire Sep 18
+OPP-007,C07,C07 implementation support (post-selection),FF,won,1.00,140000.00,2026-04-01,"SOW signed Mar 20; started Apr 1 as C07-R1. M3 accepted Oct 20, paid Nov 19; project complete"
+OPP-008,C14,Bellwether Clinics - fractional FP&A retainer,RET,won,1.00,96000.00,2026-09-01,"Signed Jul 16 as C14, 16,000 a month for six months, billed quarterly in advance. Amendment 1 moved the term to Sep 1, 2026 to Feb 28, 2027. INV-26-0100 paid Dec 16. OPP-034 follows"
+OPP-009,C03,C03 phase 2 - promotion effectiveness,T&M,won,1.00,292000.00,2026-06-01,"Started Jun 1 as C03-R1, standard rates. Amendment signed Aug 26: 292,000 through Nov 30, with a discount above 150,000. Ended Nov 30; see OPP-022"
+OPP-010,C11,C11 Q3 price-review add-on,RET,won,1.00,18000.00,2026-09-01,First review delivered Sep 25; paid Oct 28. A second review is OPP-027
+OPP-011,NEW-004,Copperline Utilities - rate-case support,T&M,lost,0.00,90000.00,2026-07-06,Client chose another firm (Jun 19)
+OPP-012,C06,C06 change order CO-C06-01 - two added business units in M3,FF,won,1.00,42000.00,2026-04-01,"Signed Jun 4 at 42,000 against 60,000 asked; billed Jun 5"
+OPP-013,NEW-005,Prairie Tool & Die - inventory diagnostic,FF,won,1.00,85000.00,2026-10-05,"Signed Sep 16 as C15, fixed fee 85,000, two milestones. M1 paid Dec 7. Final report sent Dec 18. No further work for now; ask again in the spring"
+OPP-014,C01,C01 extension Jul-Dec 2026 (staffing model roll-out),T&M,won,1.00,300000.00,2026-07-01,"SOW signed Jun 25; started Jul 1 as C01-R1, standard rates, up to 300,000. Agreement ended Dec 31; see OPP-023"
+OPP-015,C08,C08 network implementation support,T&M,won,1.00,110000.00,2026-10-19,"SOW signed Oct 14; started Oct 19 as C08-R1, standard rates, up to 110,000 through Jan 29, 2027. See OPP-032"
+OPP-016,NEW-006,Lanternfield Schools - budget process review,FF,lost,0.00,70000.00,2026-10-01,Client chose the other firm (Oct 9)
+OPP-017,C05,C05 extension Sep-Nov 2026 (S&OP support),T&M,won,1.00,90000.00,2026-09-01,"Started Sep 1 as C05-R1: up to 30,000 a month, standard rates, net 30. Ended Nov 30; OPP-020 follows"
+OPP-018,C16,Alder Creek Foods - close process review,FF,won,1.00,60000.00,2027-01-11,"SOW signed Dec 17 as C16, fixed fee 60,000, two milestones of 30,000 billed on acceptance. Starts Jan 11"
+OPP-019,C02,C02 support Oct-Dec 2026 (two added sites),T&M,won,1.00,75000.00,2026-10-08,"SOW signed Oct 8; C02-R2, standard rates, up to 75,000. Agreement ended Dec 31; see OPP-028"
+OPP-020,C05,C05 support Dec 2026-Feb 2027 (lighter S&OP support),T&M,won,1.00,45000.00,2026-12-01,"SOW signed Nov 24: C05-R2, standard rates, up to 15,000 a month, Dec 1 to Feb 26, 2027"
+OPP-021,C04,C04 year-end close support Nov 2026-Jan 2027,T&M,won,1.00,60000.00,2026-11-12,"SOW signed Nov 12; started the same day as C04-R2, standard rates less 10%, up to 60,000 after the discount through Jan 29, 2027. See OPP-033"
+OPP-022,C03,C03 follow-on work from January 2027,T&M,negotiate,0.70,40000.00,2027-01-11,Client said on Dec 17 that the proposal fits. Cannot sign before its budget opens on Jan 6
+OPP-023,C01,C01 staffing model support 2027,T&M,negotiate,0.90,210000.00,2027-01-11,"Client approved up to 210,000 for January to June on Dec 15. Signatures expected about Jan 8. No work before then"
+OPP-024,C09,C09 retainer renewal 2027,RET,won,1.00,144000.00,2027-01-01,"Agreement signed Dec 10: 12,000 a month for 2027, billed quarterly in advance"
+OPP-025,C10,C10 retainer renewal 2027,RET,won,1.00,198000.00,2027-01-01,"Client accepted 16,500 a month on Dec 14. Agreement signed Dec 17"
+OPP-026,C11,C11 retainer renewal 2027,RET,won,1.00,342000.00,2027-01-01,"Agreement signed Dec 14: 28,500 a month for 2027, billed quarterly in advance"
+OPP-027,C11,C11 second price review Q1 2027,RET,propose,0.60,18000.00,2027-02-01,Client will decide after its January budget meeting. Not signed; no work before then
+OPP-028,C02,C02 support from January 2027,T&M,propose,0.60,30000.00,2027-01-11,"Client asked on Dec 10 for about two days a month, up to 30,000 through March. Proposal to be sent"
+OPP-029,NEW-008,Thornfield Credit Partners - close process review,FF,qualify,0.15,55000.00,2027-02-01,"Target client, M. Ellison. Second call Dec 10, lunch Dec 21. Wants an outline in January"
+OPP-030,NEW-009,Redbank Industrial Supply - inventory diagnostic,FF,qualify,0.15,75000.00,2027-02-01,"Target client, D. Okafor. Lunch Dec 10. Plant visit offered for February"
+OPP-031,NEW-010,Marlowe Pet Foods - pricing review,T&M,lost,0.00,60000.00,2027-02-01,"Target client, R. Solis. Client is keeping its current adviser (Dec 9)"
+OPP-032,C08,C08 support Feb-Apr 2027,T&M,qualify,0.40,40000.00,2027-02-01,"Client expects lighter support, perhaps 40,000. Will confirm in January"
+OPP-033,C04,C04 forecast updates from February 2027,T&M,qualify,0.30,24000.00,2027-02-01,Client will describe the work after its Jan 19 board meeting
+OPP-034,C14,C14 retainer renewal from March 2027,RET,negotiate,0.80,96000.00,2027-03-01,Client agreed by message on Dec 31 to the same scope. Agreement not sent yet

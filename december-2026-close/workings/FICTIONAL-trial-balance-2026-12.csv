@@ -1,0 +1,76 @@
+account,name,opening_balance,source_debits,source_credits,approved_entries,closing_balance,year_end_closing_entry,opening_2027
+1000,Cash - Operating (Summit Mercantile Bank x4417),929939.33,327243.4,405299.09,0.0,851883.64,0.0,851883.64
+1010,Cash - Reserve money market (Summit Mercantile x8820),259909.91,860.91,0.0,0.0,260770.82,0.0,260770.82
+1100,Accounts receivable - billed,258283.15,358582.45,330744.65,-4500.0,281620.95,0.0,281620.95
+1110,Allowance for doubtful accounts,-1291.43,0.0,0.0,-116.68,-1408.11,0.0,-1408.11
+1200,Unbilled receivables - T&M (contract asset),173335.0,3501.25,176567.5,123564.25,123833.0,0.0,123833.0
+1210,Unbilled receivables - fixed fee (contract asset),27852.68,0.0,0.0,19415.61,47268.29,0.0,47268.29
+1220,Unbilled reimbursable expenses,6514.95,0.0,6514.95,4220.2,4220.2,0.0,4220.2
+1300,Prepaid expenses,59955.0,15000.0,0.0,-20635.0,54320.0,0.0,54320.0
+1310,Prepaid AI usage credits,3592.8,0.0,2577.87,0.0,1014.93,0.0,1014.93
+1350,Employee advances,221.15,0.0,0.0,-221.15,0.0,0.0,0.0
+1400,Security deposits,30000.0,0.0,0.0,0.0,30000.0,0.0,30000.0
+1500,Computer equipment,73160.0,0.0,0.0,0.0,73160.0,0.0,73160.0
+1510,Furniture and fixtures,61050.0,0.0,0.0,0.0,61050.0,0.0,61050.0
+1520,Audio-visual and conference equipment,24880.0,0.0,0.0,0.0,24880.0,0.0,24880.0
+1590,Accumulated depreciation,-103693.09,0.0,0.0,-2538.38,-106231.47,0.0,-106231.47
+2000,Accounts payable,-4568.8,46249.78,45736.53,0.0,-4055.55,0.0,-4055.55
+2050,Corporate card payable,-7954.04,5903.04,6304.99,0.0,-8355.99,0.0,-8355.99
+2100,Accrued payroll - wages,-89946.56,0.0,0.0,57238.7,-32707.86,0.0,-32707.86
+2110,Accrued payroll taxes and benefits,-22111.46,0.0,0.0,4341.19,-17770.27,0.0,-17770.27
+2120,Accrued bonuses,-152060.56,0.0,0.0,-14173.4,-166233.96,0.0,-166233.96
+2130,Payroll withholdings payable,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2140,Accrued guaranteed payments - partners,-70949.43,0.0,0.0,12964.27,-57985.16,0.0,-57985.16
+2200,Accrued contractor costs,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2210,Accrued expenses - other,-3019.66,3400.35,2778.5,-23.92,-2421.73,0.0,-2421.73
+2220,Accrued AI usage,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2300,Deferred revenue - retainers (contract liability),-106500.0,0.0,175500.0,79000.0,-203000.0,0.0,-203000.0
+2310,Contract liabilities - fixed fee billings in excess,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2400,Line of credit,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2500,Distributions payable,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2600,Illinois replacement tax payable,445.06,0.0,0.0,1991.21,2436.27,0.0,2436.27
+3010,Partner capital - Ellison,-415082.49,0.0,0.0,0.0,-415082.49,-71432.71,-486515.2
+3020,Partner capital - Okafor,-311311.86,0.0,0.0,0.0,-311311.86,-53574.53,-364886.39
+3030,Partner capital - Solis,-311311.86,0.0,0.0,0.0,-311311.86,-53574.55,-364886.41
+3310,Partner distributions - Ellison,90283.53,0.0,0.0,0.0,90283.53,-90283.53,0.0
+3320,Partner distributions - Okafor,67712.65,0.0,0.0,0.0,67712.65,-67712.65,0.0
+3330,Partner distributions - Solis,67712.63,0.0,0.0,0.0,67712.63,-67712.63,0.0
+3900,Current-year net income,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+4000,Revenue - time and materials,-2880314.71,0.0,0.0,-123564.25,-3003878.96,3003878.96,0.0
+4100,Revenue - fixed fee,-757852.68,0.0,0.0,-19415.61,-777268.29,777268.29,0.0
+4200,Revenue - retainers,-691500.0,0.0,0.0,-74500.0,-766000.0,766000.0,0.0
+4300,Revenue - reimbursable expenses billed,-63717.85,0.0,0.0,-4220.2,-67938.05,67938.05,0.0
+4900,Revenue adjustments and write-downs,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+5000,Salaries - billable staff,1618635.32,208624.99,0.0,-48527.29,1778733.02,-1778733.02,0.0
+5010,Payroll taxes - billable staff,147385.36,18604.9,0.0,-1731.31,164258.95,-164258.95,0.0
+5020,Benefits - billable staff,288995.48,29045.01,0.0,-1941.11,316099.38,-316099.38,0.0
+5030,Bonus - billable staff,129055.99,0.0,0.0,12065.33,141121.32,-141121.32,0.0
+5040,Guaranteed payments - partners,618209.83,72924.0,0.0,-12964.27,678169.56,-678169.56,0.0
+5100,Subcontractor costs,114600.0,0.0,0.0,0.0,114600.0,-114600.0,0.0
+5200,Reimbursable expenses incurred,63717.85,4220.2,0.0,0.0,67938.05,-67938.05,0.0
+5300,Non-reimbursable project expenses,413.8,0.0,0.0,0.0,413.8,-413.8,0.0
+5400,AI usage - client delivery,20549.21,967.35,0.0,0.0,21516.56,-21516.56,0.0
+6000,Salaries - operations staff,287186.71,36485.79,0.0,-8513.33,315159.17,-315159.17,0.0
+6010,Payroll taxes - operations staff,25614.37,3253.32,0.0,-305.15,28562.54,-28562.54,0.0
+6020,Benefits - operations staff,49437.45,4909.41,0.0,-340.55,54006.31,-54006.31,0.0
+6030,Bonus - operations staff,23004.57,0.0,0.0,2108.07,25112.64,-25112.64,0.0
+6100,Rent and occupancy,174781.86,930.98,0.0,15023.92,190736.76,-190736.76,0.0
+6150,Software and subscriptions,46547.89,2072.99,0.0,2205.0,50825.88,-50825.88,0.0
+6160,AI seat licences,7980.0,735.0,0.0,0.0,8715.0,-8715.0,0.0
+6170,AI usage - internal,20857.99,1610.52,0.0,0.0,22468.51,-22468.51,0.0
+6200,Insurance,39610.0,250.0,0.0,3430.0,43290.0,-43290.0,0.0
+6250,Professional fees,51633.0,4655.0,0.0,0.0,56288.0,-56288.0,0.0
+6300,Marketing and business development,24206.5,0.0,0.0,0.0,24206.5,-24206.5,0.0
+6350,Travel and meals - non-billable,5099.7,307.9,0.0,0.0,5407.6,-5407.6,0.0
+6400,Recruiting,29889.15,0.0,0.0,0.0,29889.15,-29889.15,0.0
+6450,Training and professional development,4999.0,419.0,0.0,0.0,5418.0,-5418.0,0.0
+6500,Office supplies and small equipment,5507.86,346.5,0.0,0.0,5854.36,-5854.36,0.0
+6550,Telecom and internet,5348.2,486.2,0.0,0.0,5834.4,-5834.4,0.0
+6600,Bad debt expense,25346.91,0.0,0.0,116.68,25463.59,-25463.59,0.0
+6700,Depreciation,25389.86,0.0,0.0,2538.38,27928.24,-27928.24,0.0
+6800,Bank and card fees,578.5,48.5,0.0,0.0,627.0,-627.0,0.0
+6900,Other general and administrative,5605.9,1246.25,0.0,0.0,6852.15,-6852.15,0.0
+7000,Interest income,-9097.54,0.0,860.91,0.0,-9958.45,9958.45,0.0
+7100,Interest expense,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7200,Other income and expense,-900.0,0.0,0.0,0.0,-900.0,900.0,0.0
+7300,Illinois replacement tax,8147.92,0.0,0.0,-1991.21,6156.71,-6156.71,0.0

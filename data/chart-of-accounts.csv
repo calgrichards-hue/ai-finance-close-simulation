@@ -1,0 +1,76 @@
+label,account,name,type,statement_line
+FICTIONAL,1000,Cash - Operating (Summit Mercantile Bank x4417),Asset,Balance sheet: Cash
+FICTIONAL,1010,Cash - Reserve money market (Summit Mercantile x8820),Asset,Balance sheet: Cash
+FICTIONAL,1100,Accounts receivable - billed,Asset,"Balance sheet: Accounts receivable, net"
+FICTIONAL,1110,Allowance for doubtful accounts,Contra-asset,"Balance sheet: Accounts receivable, net"
+FICTIONAL,1200,Unbilled receivables - T&M (contract asset),Asset,Balance sheet: Unbilled receivables (contract assets)
+FICTIONAL,1210,Unbilled receivables - fixed fee (contract asset),Asset,Balance sheet: Unbilled receivables (contract assets)
+FICTIONAL,1220,Unbilled reimbursable expenses,Asset,Balance sheet: Unbilled receivables (contract assets)
+FICTIONAL,1300,Prepaid expenses,Asset,Balance sheet: Prepaid expenses and other current assets
+FICTIONAL,1310,Prepaid AI usage credits,Asset,Balance sheet: Prepaid expenses and other current assets
+FICTIONAL,1350,Employee advances,Asset,Balance sheet: Prepaid expenses and other current assets
+FICTIONAL,1400,Security deposits,Asset,Balance sheet: Security deposits
+FICTIONAL,1500,Computer equipment,Asset,"Balance sheet: Property and equipment, net"
+FICTIONAL,1510,Furniture and fixtures,Asset,"Balance sheet: Property and equipment, net"
+FICTIONAL,1520,Audio-visual and conference equipment,Asset,"Balance sheet: Property and equipment, net"
+FICTIONAL,1590,Accumulated depreciation,Contra-asset,"Balance sheet: Property and equipment, net"
+FICTIONAL,2000,Accounts payable,Liability,Balance sheet: Accounts payable
+FICTIONAL,2050,Corporate card payable,Liability,Balance sheet: Accrued expenses and other liabilities
+FICTIONAL,2100,Accrued payroll - wages,Liability,Balance sheet: Accrued compensation and partner pay
+FICTIONAL,2110,Accrued payroll taxes and benefits,Liability,Balance sheet: Accrued compensation and partner pay
+FICTIONAL,2120,Accrued bonuses,Liability,Balance sheet: Accrued compensation and partner pay
+FICTIONAL,2130,Payroll withholdings payable,Liability,Balance sheet: Accrued compensation and partner pay
+FICTIONAL,2140,Accrued guaranteed payments - partners,Liability,Balance sheet: Accrued compensation and partner pay
+FICTIONAL,2200,Accrued contractor costs,Liability,Balance sheet: Accrued expenses and other liabilities
+FICTIONAL,2210,Accrued expenses - other,Liability,Balance sheet: Accrued expenses and other liabilities
+FICTIONAL,2220,Accrued AI usage,Liability,Balance sheet: Accrued expenses and other liabilities
+FICTIONAL,2300,Deferred revenue - retainers (contract liability),Liability,Balance sheet: Deferred revenue (contract liabilities)
+FICTIONAL,2310,Contract liabilities - fixed fee billings in excess,Liability,Balance sheet: Deferred revenue (contract liabilities)
+FICTIONAL,2400,Line of credit,Liability,Balance sheet: Line of credit
+FICTIONAL,2500,Distributions payable,Liability,Balance sheet: Distributions payable
+FICTIONAL,2600,Illinois replacement tax payable,Liability,Balance sheet: Illinois replacement tax payable
+FICTIONAL,3010,Partner capital - Ellison,Equity,Balance sheet: Partners' capital
+FICTIONAL,3020,Partner capital - Okafor,Equity,Balance sheet: Partners' capital
+FICTIONAL,3030,Partner capital - Solis,Equity,Balance sheet: Partners' capital
+FICTIONAL,3310,Partner distributions - Ellison,Equity,Balance sheet: Partner distributions (current year)
+FICTIONAL,3320,Partner distributions - Okafor,Equity,Balance sheet: Partner distributions (current year)
+FICTIONAL,3330,Partner distributions - Solis,Equity,Balance sheet: Partner distributions (current year)
+FICTIONAL,3900,Current-year net income,Equity,Balance sheet: Current-year net income
+FICTIONAL,4000,Revenue - time and materials,Revenue,Income statement: Revenue - time and materials
+FICTIONAL,4100,Revenue - fixed fee,Revenue,Income statement: Revenue - fixed fee
+FICTIONAL,4200,Revenue - retainers,Revenue,Income statement: Revenue - retainers
+FICTIONAL,4300,Revenue - reimbursable expenses billed,Revenue,Income statement: Revenue - reimbursable expenses
+FICTIONAL,4900,Revenue adjustments and write-downs,Contra-revenue,Income statement: Revenue adjustments
+FICTIONAL,5000,Salaries - billable staff,COS,Income statement: Cost of services - people
+FICTIONAL,5010,Payroll taxes - billable staff,COS,Income statement: Cost of services - people
+FICTIONAL,5020,Benefits - billable staff,COS,Income statement: Cost of services - people
+FICTIONAL,5030,Bonus - billable staff,COS,Income statement: Cost of services - people
+FICTIONAL,5040,Guaranteed payments - partners,COS,Income statement: Cost of services - people
+FICTIONAL,5100,Subcontractor costs,COS,Income statement: Cost of services - subcontractors
+FICTIONAL,5200,Reimbursable expenses incurred,COS,Income statement: Cost of services - project expenses
+FICTIONAL,5300,Non-reimbursable project expenses,COS,Income statement: Cost of services - project expenses
+FICTIONAL,5400,AI usage - client delivery,COS,Income statement: Cost of services - AI usage
+FICTIONAL,6000,Salaries - operations staff,OpEx,Income statement: Operating - people
+FICTIONAL,6010,Payroll taxes - operations staff,OpEx,Income statement: Operating - people
+FICTIONAL,6020,Benefits - operations staff,OpEx,Income statement: Operating - people
+FICTIONAL,6030,Bonus - operations staff,OpEx,Income statement: Operating - people
+FICTIONAL,6100,Rent and occupancy,OpEx,Income statement: Operating - occupancy
+FICTIONAL,6150,Software and subscriptions,OpEx,Income statement: Operating - software and AI
+FICTIONAL,6160,AI seat licences,OpEx,Income statement: Operating - software and AI
+FICTIONAL,6170,AI usage - internal,OpEx,Income statement: Operating - software and AI
+FICTIONAL,6200,Insurance,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,6250,Professional fees,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,6300,Marketing and business development,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,6350,Travel and meals - non-billable,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,6400,Recruiting,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,6450,Training and professional development,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,6500,Office supplies and small equipment,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,6550,Telecom and internet,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,6600,Bad debt expense,OpEx,Income statement: Operating - bad debt
+FICTIONAL,6700,Depreciation,OpEx,Income statement: Operating - depreciation
+FICTIONAL,6800,Bank and card fees,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,6900,Other general and administrative,OpEx,Income statement: Operating - general and administrative
+FICTIONAL,7000,Interest income,Other,Income statement: Other income (expense)
+FICTIONAL,7100,Interest expense,Other,Income statement: Other income (expense)
+FICTIONAL,7200,Other income and expense,Other,Income statement: Other income (expense)
+FICTIONAL,7300,Illinois replacement tax,Other,Income statement: Illinois replacement tax

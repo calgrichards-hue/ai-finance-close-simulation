@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FICTIONAL - MacGuffin forecast FD-2026-12</title>
+<meta name="claude:search" content="Outlook dashboard for a fictional 20-person consulting firm, MacGuffin Advisory. It shows the 2026 result against budget and cash from January to June 2027 against a reserve floor. Viewers switch between signed work only, a base case and all deals won, and change reduced hours, the partner payout and late client payments. Navy and blue house style with white cards.">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6f9,#0b0b0b);--pan:light-dark(#ffffff,#191919);--ink:light-dark(#191919,#efefef);--mut:light-dark(#5c5c5c,#a3a3a3);--rule:light-dark(#e2e5ea,#303030);--axis:light-dark(#c2c2c2,#474747);
+--navy:#0e3d7e;--navy2:#0f4a96;--tint:light-dark(#eaf3fe,#14233a);
+--act:light-dark(#0e3d7e,#9dc8f7);--fc:light-dark(#257de0,#338ced);--base:light-dark(#257de0,#338ced);--bull:light-dark(#00b894,#00a888);--bear:light-dark(#f47230,#e76624);--sig:light-dark(#7a4fc4,#a98be6);--fl:light-dark(#191919,#efefef);
+--good:light-dark(#0aac23,#0aac23);--bad:light-dark(#dc3c3d,#dc3c3d);--gtx:light-dark(#006c10,#53c556);--btx:light-dark(#b8282a,#f07a7b);
+--teal:var(--fc);--cla:var(--bad)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.fict{background:var(--cla);color:#fff;padding:8px max(5vw,16px);font-size:14px;font-weight:600}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.05;font-weight:800;margin:0 0 10px}
+h2{font-size:24px;line-height:1.15;margin:0 0 6px;font-weight:800}
+p.lede{font-size:17px;max-width:70ch;margin:0 0 18px;color:var(--mut)}
+.sub{color:var(--mut);font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.kpi{padding:12px 14px 14px 0}
+.kpi b{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;line-height:1.1}
+.kpi span{font-size:13px;color:var(--mut)}
+.kpi i{font-style:normal;font-size:13px;font-weight:600}
+.up{color:var(--teal)}.dn{color:var(--cla)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:28px;margin-top:22px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.seg{display:flex;gap:0;border:2px solid var(--ink);border-radius:4px;overflow:hidden;width:max-content;max-width:100%}
+.seg button{font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif;background:transparent;color:var(--ink);border:0;padding:10px 20px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+aside{background:var(--pan);padding:16px;border-top:4px solid var(--teal)}
+aside h3{font-size:16px;margin:14px 0 6px}
+aside h3:first-child{margin-top:0}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) 124px;gap:4px 10px;align-items:center;font-size:14px;margin:4px 0 12px}
+.ctl small{display:block;color:var(--mut);font-size:13px}
+.ctl input[type=range]{grid-column:1/-1;width:100%;min-height:28px;padding:0;border:0;background:transparent;accent-color:var(--teal)}
+.ctl.chg>span>b{color:var(--cla)}
+.take{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:22px}
+#tk{columns:2 340px;column-gap:32px}#tk li{break-inside:avoid}
+@media(max-width:900px){.take{grid-template-columns:minmax(0,1fr)}}
+#tk{padding-left:1.2em;margin:6px 0}#tk li{margin:0 0 10px}#tk b{font-weight:800}
+.drv th{text-align:left}.drv td{white-space:normal;text-align:left;vertical-align:top}.drv td:first-child{position:static;font-weight:600}.drv td.n{text-align:right;white-space:nowrap}
+.sh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.pick{display:flex;gap:8px;align-items:center;font-weight:600}.pick select{width:auto}
+label small{display:block;color:var(--mut);font-size:13px}
+input,select{font:16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:8px;min-height:40px;border:1px solid var(--rule);border-radius:3px;background:var(--bg);color:var(--ink);width:100%}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.btn{font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 14px;min-height:44px;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:3px;cursor:pointer}
+svg{display:block;width:100%}
+svg text{fill:var(--mut);font:13px system-ui,-apple-system,"Segoe UI",sans-serif}
+.chart{margin:8px 0 26px}
+.leg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:4px 0}
+.leg span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--bg)}
+thead th{border-bottom:2px solid var(--ink);font-weight:600}
+tr.tot td{font-weight:800}
+td.act,th.act{background:color-mix(in srgb,var(--teal) 12%,transparent)}
+.bridge .row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 100px;gap:10px;align-items:center;font-size:14px;padding:4px 0;border-bottom:1px solid var(--rule)}
+.bridge .bar{position:relative;height:18px}
+.bridge .bar i{position:absolute;top:0;height:18px}
+.bridge .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.note{font-size:13px;color:var(--mut)}
+.src{background:var(--pan)}
+.src li{margin:4px 0}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+#dist td:first-child{white-space:normal;position:static}
+@media(max-width:600px){table{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* MacGuffin house style: shared with the planning pack doc */
+.fict{background:#f9dca4;color:#191919;font-weight:600}
+.hdr{background:var(--navy);color:#fff;padding:clamp(22px,3.5vw,40px) max(5vw,16px) 0}
+.hdr .sub{color:#cce3fd}.hdr h1{color:#fff}.hdr p.lede{color:#e6effa}
+.hdr .seg{border-color:#fff}.hdr .seg button{color:#fff}.hdr .seg button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.hdr .note{color:#cce3fd}
+.badge{display:inline-block;background:#caecc8;color:#063d0c;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-left:8px;vertical-align:2px}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--navy2);display:flex;gap:4px;flex-wrap:wrap;padding:6px max(5vw,16px);margin:18px calc(-1*max(5vw,16px)) 0}
+nav.toc a{color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:4px;min-height:40px;display:inline-flex;align-items:center}
+nav.toc a:hover,nav.toc a:focus-visible{background:rgba(255,255,255,.15)}
+.card{background:var(--pan);border:1px solid var(--rule);border-radius:8px;padding:clamp(16px,2.4vw,26px)}
+.kpis{border:0;gap:12px;margin-top:18px}
+.kpi{background:var(--pan);border:1px solid var(--rule);border-top:4px solid var(--fc);border-radius:8px;padding:12px 14px}
+.kpi b{color:var(--ink)}
+.up{color:var(--gtx)}.dn{color:var(--btx)}
+.callout{border-left:6px solid var(--fc);background:var(--tint)}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--fc);margin:0 0 4px}
+aside{background:var(--pan);border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:8px}
+.band.alt{background:var(--pan)}
+thead th{border-bottom:2px solid var(--navy);background:var(--tint)}
+th:first-child,td:first-child{background:var(--pan)}
+thead th:first-child{background:var(--tint)}
+.ctl.chg>span>b{color:var(--fc)}
+.ctl input[type=range]{accent-color:var(--fc)}
+.kpi{display:flex;flex-direction:column}.kpi>span{line-height:1.3;min-height:2.6em}.kpi b{font-size:clamp(22px,2.3vw,29px)}
+.grid{align-items:start}
+@media(min-width:901px){aside{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow-y:auto}}
+@media(max-width:700px){nav.toc{flex-wrap:nowrap;overflow-x:auto}nav.toc a{white-space:nowrap}}
+h3{font-size:17px;margin:16px 0 4px}@media(max-width:600px){#wt td:first-child,#mt td:first-child{white-space:normal;min-width:130px}}#pt td:first-child,#pc td:first-child{white-space:normal;position:static}
+</style>
+</head>
+<body>
+<div class="fict">FICTIONAL COMPANY. Practice data for a training exercise. Not a real business; all names and figures are invented.</div>
+<header class="hdr"><div class="wrap">
+<p class="sub">MacGuffin Advisory LLC · 2026 result and January to June 2027 outlook · FD-2026-12 · built from TB-2026-12 <span class="badge">Signed off, Dec 27, 2026</span></p>
+<h1 id="headline"></h1>
+<p class="lede" id="lede"></p>
+<div class="seg" role="group" aria-label="Client work counted">
+<button id="c-0" aria-pressed="false">Signed only</button><button id="c-1" aria-pressed="true">Base</button><button id="c-2" aria-pressed="false">All deals won</button>
+</div>
+<p class="note" id="cnote"></p>
+<nav class="toc" aria-label="Sections"><a href="#outlook">Outlook</a><a href="#year">2026 result</a><a href="#work">Client work</a><a href="#payout">Partner payout</a><a href="#detail">Detail</a><a href="#sources">Sources</a></nav>
+</div></header>
+
+<section class="band" id="outlook"><div class="wrap">
+<div class="kpis" id="kpis"></div>
+<div class="grid">
+<div class="card">
+<h2>Cash against the reserve floor</h2>
+<p class="sub">Month-end cash in both accounts. July to December 2026 is actual. The three lines are the three views of client work, with the settings beside the chart. The undrawn $500,000 line of credit is not counted.</p>
+<div class="leg"><span style="--c:var(--act)">Actual</span><span style="--c:var(--bear)">Signed only</span><span style="--c:var(--base)">Base</span><span style="--c:var(--bull)">All deals won</span><span style="--c:var(--ink)">Reserve floor (dashed)</span></div>
+<svg id="chCash" height="300" class="chart" role="img" aria-label="Month-end cash against the reserve floor"></svg>
+<h2>Revenue against cost, by month</h2>
+<p class="sub" id="gapSub"></p>
+<div class="leg"><span style="--c:var(--act)">Signed work</span><span style="--c:var(--fc)">Open deals counted</span><span style="--c:var(--ink)">Total cost (line)</span></div>
+<svg id="chGap" height="250" class="chart" role="img" aria-label="Revenue and cost by month"></svg>
+</div>
+<aside>
+<h3>Change the outlook</h3>
+<label class="ctl" for="i-cut"><span>Shorter hours and pay from February<small>Share taken off pay for staff and partners</small></span><b id="o-cut"></b><input type="range" id="i-cut" min="0" max="30" step="5" value="0"></label>
+<label class="ctl" for="i-pay"><span>Partner payout in April<small>Estimate; no payment is approved</small></span><select id="i-pay"><option value="57000">$57,000</option><option value="28000">$28,000</option><option value="0">None</option></select></label>
+<label class="ctl" for="i-late"><span>When clients pay<small>Usual dates, or one month later</small></span><select id="i-late"><option value="0">Usual dates</option><option value="1">A month late</option></select></label>
+<div class="btns"><button class="btn" id="reset">Reset</button></div>
+<p class="note">The view above (signed only, base, all deals) sets how much unsigned work counts.</p>
+</aside>
+</div>
+</div></section>
+
+<section class="band alt" id="year"><div class="wrap">
+<h2>2026 net income was $404,291, against a budget of $693,987</h2>
+<p class="sub">January to June earned $492,930, which was $240,513 more than budgeted. July to December lost $88,639, which was $530,209 under budget. Billed hours fell from 1,995 in April to 929 in December.</p>
+<div class="two">
+<div><h3>Net income by month</h3><div class="leg"><span style="--c:var(--act)">Actual</span><span style="--c:var(--ink)">Budget (line)</span></div><svg id="chNI" height="250" class="chart" role="img" aria-label="Net income by month against budget"></svg></div>
+<div><h3>Share of staff time billed</h3><div class="leg"><span style="--c:var(--act)">Actual</span><span style="--c:var(--ink)">Budget (line)</span></div><svg id="chU" height="250" class="chart" role="img" aria-label="Utilization by month against budget"></svg></div>
+</div>
+<p class="note">November hours are 1,157.00, corrected for 1.25 hours of training time (F-2026-12-04). The signed November files still show 1,158.25.</p>
+</div></section>
+
+<section class="band" id="work"><div class="wrap card">
+<h2>Client work, January to June 2027</h2>
+<p class="sub">Signed agreements count in full in every view. The base counts each open deal at its odds in the December pipeline.</p>
+<div class="scroll"><table id="wt"></table></div>
+</div></section>
+
+<section class="band alt" id="payout"><div class="wrap">
+<h2>The partner payout under the policy is $57,000</h2>
+<p class="sub">Cal chose "Skip for now, look again in April" (Dec 27, 2026). Nothing is approved to pay. The outlook keeps the $57,000 as an estimate in April.</p>
+<div class="two"><div class="scroll"><table id="pt"></table></div>
+<div class="scroll"><table id="pc"></table></div></div>
+</div></section>
+
+<section class="band" id="detail"><div class="wrap card">
+<h2>Month by month</h2>
+<p class="sub">Dollars in thousands, for the view and settings chosen above.</p>
+<div class="scroll"><table id="mt"></table></div>
+</div></section>
+
+<section class="band src" id="sources"><div class="wrap">
+<h2>Sources and method</h2>
+<ul>
+<li><b>2026:</b> TB-2026-01 to TB-2026-11 (signed off) and TB-2026-12 (signed off by Cal, Dec 27, 2026), in the close workbooks. The budget is the 2026 budget with amendment A1. There is no 2027 budget yet, so the outlook has no budget to compare with.</li>
+<li><b>Signed work:</b> agreements on file at Dec 31. Northfork and Calder show what is left of their limits ($19,018.50 and $32,595.00), all in January. Alder Creek's $60,000 is spread by working day from Jan 11 to Mar 12.</li>
+<li><b>Open deals:</b> pipeline file in the December drop, OPP-022 to OPP-034, with their value and odds. Lengths are Claude's assumption where the file gives none. Deals not yet known are not counted, so April to June will look better than this if selling goes well.</li>
+<li><b>Pay:</b> the December roster by weekday, two paydays every month, health premiums of $24,150, no raises and no hires. Payroll tax starts higher in January and February, as it did in 2026. Bonuses and their tax, $227,212.86, are paid in March.</li>
+<li><b>Other costs:</b> the October to December average, plus the $6,800 event cost in April. AI use is paid monthly at the October to December average. Yearly software and insurance bills fall in March and June, at the 2026 amounts.</li>
+<li><b>Cash from clients:</b> open invoices on each client's usual pattern; hourly work two months after the month worked; Alder Creek 30 days after each acceptance.</li>
+<li><b>Illinois tax:</b> 1.5% of income for the year to date, as in the books. This corrects the November forecast, which gave a loss month no credit (R-2026-11-01). The corrected November base was $420,240, not $418,492. The model was run with a profit followed by loss months, and the tax came back down as it should. The $2,436.27 overpaid for 2026 is not counted as cash.</li>
+</ul>
+<h2>Change log</h2>
+<ul><li><b>FD-2026-12</b> (Dec 27, 2026): 2026 is complete. The page now looks ahead to January to June 2027. The last forecast, with the tax corrected, expected a December loss of $114,806; the result was $130,756. FY2026 net income is $15,950 lower than that forecast. Signed off with the payout estimate moved from January to April, because Cal skipped the payment for now.</li></ul>
+</div></section>
+
+<script>
+const DATA={"H": [{"rev": 450779.72000000003, "svc": 444044.82, "ni": 103510.96, "bni": 36638.88, "brev": 426243.38, "hrs": 1761.0, "util": 0.6474, "bhrs": 1717.1, "butil": 0.66, "cash": 776346.6, "people": 281435.54}, {"rev": 429113.42, "svc": 423613.42, "ni": 106283.86, "bni": 9963.52, "brev": 399949.15, "hrs": 1683.75, "util": 0.6516, "bhrs": 1611.18, "butil": 0.66, "cash": 660258.22, "people": 256902.77}, {"rev": 390274.81, "svc": 385340.46, "ni": 40599.41, "bni": 53814.18, "brev": 462224.97, "hrs": 1829.75, "util": 0.6115, "bhrs": 1862.05, "butil": 0.66, "cash": 596632.37, "people": 288528.7}, {"rev": 488522.67, "svc": 483841.92, "ni": 70382.57, "bni": 70829.97, "brev": 484069.81, "hrs": 1995.25, "util": 0.6346, "bhrs": 1966.42, "butil": 0.66, "cash": 636848.53, "people": 299066.75}, {"rev": 425915.14, "svc": 418499.24, "ni": 76939.99, "bni": 39149.63, "brev": 441642.27, "hrs": 1788.25, "util": 0.6209, "bhrs": 1796.9, "butil": 0.66, "cash": 618438.87, "people": 286427.95}, {"rev": 451108.93, "svc": 445513.43, "ni": 95213.06, "bni": 42021.13, "brev": 458459.76, "hrs": 1657.75, "util": 0.5482, "bhrs": 1865.33, "butil": 0.66, "cash": 701966.96, "people": 297787.29}, {"rev": 399993.29, "svc": 394405.24, "ni": 32563.81, "bni": 71749.69, "brev": 482777.22, "hrs": 1594.25, "util": 0.5032, "bhrs": 1989.91, "butil": 0.66, "cash": 966010.75, "people": 309347.68}, {"rev": 377532.0, "svc": 371958.85, "ni": 38778.36, "bni": 56033.93, "brev": 465922.91, "hrs": 1506.5, "util": 0.4982, "bhrs": 1935.45, "butil": 0.67, "cash": 990621.66, "people": 286226.9}, {"rev": 364679.0, "svc": 359079.35, "ni": 24054.05, "bni": 77629.35, "brev": 488762.28, "hrs": 1537.75, "util": 0.50853, "bhrs": 2030.32, "butil": 0.67, "cash": 1044108.03, "people": 297787.29}, {"rev": 335891.92, "svc": 330311.27, "ni": -5462.97, "bni": 104563.89, "brev": 513124.25, "hrs": 1460.0, "util": 0.46086, "bhrs": 2131.53, "butil": 0.67, "cash": 1135366.44, "people": 297787.31}, {"rev": 279574.34, "svc": 273059.39, "ni": -47816.5, "bni": 42202.28, "brev": 437754.37, "hrs": 1157.0, "util": 0.4228801169590643, "bhrs": 1818.44, "butil": 0.67, "cash": 1189849.24, "people": 286226.9}, {"rev": 221700.06, "svc": 217479.86, "ni": -130756.0, "bni": 89390.95, "brev": 490284.89, "hrs": 928.75, "util": 0.29317, "bhrs": 2036.65, "butil": 0.67, "cash": 1112654.46, "people": 313697.81}], "O": {"cash0": 1112654.46, "floor": 533214.1, "wd": [21, 20, 23, 22, 21, 22], "wage": 8176.961538461538, "gp": 2337.3076923076924, "k401": 0.04, "tax": [0.0984, 0.0813, 0.0765, 0.0765, 0.0765, 0.0765], "health": 24150.0, "bonusM": 19309.0, "bonusDue": 227212.86, "other": 31491.78, "dep": 2538.38, "seats": 735.0, "ai": 3000.42, "aiDec": 2577.87, "interest": 848.9, "credits": 1014.93, "ar": [["Dec invoices, November work", 146620.95, 1], ["Tidewell January to March", 85500.0, 1], ["Larkspur January to March", 49500.0, 1], ["December hourly work and expenses", 128053.2, 2], ["Prairie milestone 2", 51000.0, 3]], "signed": [["Granite Peak (C09)", [12000, 12000, 12000, 12000, 12000, 12000], "q"], ["Larkspur (C10)", [16500, 16500, 16500, 16500, 16500, 16500], "q"], ["Tidewell (C11)", [28500, 28500, 28500, 28500, 28500, 28500], "q"], ["Bellwether (C14)", [16000, 16000, 0, 0, 0, 0], "paid"], ["Silverpine (C05)", [15000, 15000, 0, 0, 0, 0], "2"], ["Northfork (C04)", [19018.5, 0, 0, 0, 0, 0], "2"], ["Calder (C08)", [32595.0, 0, 0, 0, 0, 0], "2"], ["Alder Creek (C16)", [20000, 26666.67, 13333.33, 0, 0, 0], "m"], ["Prairie (C15)", [3731.7100000000064, 0, 0, 0, 0, 0], "ar"]], "deals": [["OPP-023", "Brightwater, January to June", 0.9, 210000, 1, 6], ["OPP-022", "Ambrose, follow-on", 0.7, 40000, 1, 3], ["OPP-028", "Kestrel, two days a month", 0.6, 30000, 1, 3], ["OPP-034", "Bellwether renewal", 0.8, 96000, 3, 6], ["OPP-032", "Calder, lighter support", 0.4, 40000, 2, 3], ["OPP-033", "Northfork, forecast updates", 0.3, 24000, 2, 6], ["OPP-027", "Tidewell, second price review", 0.6, 18000, 2, 1], ["OPP-029", "Thornfield, close review", 0.15, 55000, 2, 3], ["OPP-030", "Redbank, inventory diagnostic", 0.15, 75000, 2, 3]], "payables": 14833.27, "bigPrepaid": {"3": 18900.0, "6": 31200.0}, "hrsCap": [2736, 2880, 3312, 3168, 2880, 3168], "pay": {"ni": 404290.6, "paid": 225708.81}}};
+// FD-2026-12 outlook model (FICTIONAL). run(O, inp) -> January to June 2027 by month.
+// Revenue: signed agreements in full; open deals at odds (inp.odds: 0 none, 1 at their odds, 2 in full). Costs: pay by weekday, other costs at the October to December average.
+function run(O, inp) {
+  const out = []; let cash = O.cash0, ytdIbt = 0, ilAcc = 0;
+  const M = 6, recv = Array(M + 4).fill(0), perDay = O.wage + O.gp;
+  O.ar.forEach(a => recv[a[2] - 1 + (inp.late && a[2] < 4 ? 1 : 0)] += a[1]);
+  const lag = 2 + (inp.late ? 1 : 0);
+  for (let i = 0; i < M; i++) {
+    const r = { m: i + 1 }, cut = i >= 1 ? inp.cut : 0; // reduced hours can start in February
+    r.signed = 0; r.deals = 0;
+    O.signed.forEach(([n, v, how]) => {
+      r.signed += v[i];
+      if (how === '2') recv[i + lag] += v[i];
+    });
+    O.deals.forEach(([id, n, p, v, s, dur]) => {
+      const f = inp.odds === 2 ? 1 : inp.odds === 1 ? p : 0;
+      if (i + 1 >= s && i + 1 < s + dur) { const x = f * v / dur; r.deals += x; if (id === 'OPP-034') { if ((i + 1 - s) % 3 === 0) recv[i + (inp.late ? 1 : 0)] += 3 * x; } else recv[i + lag] += x; }
+    });
+    r.rev = r.signed + r.deals;
+    // costs
+    const w = O.wage * O.wd[i] * (1 - cut * inp.cutStaff), g = O.gp * O.wd[i] * (1 - cut);
+    r.people = w * (1 + O.tax[i] + O.k401) + g * (1 + O.k401) + O.health + O.bonusM;
+    r.other = O.other + O.dep + O.seats + O.ai + (i === 3 ? 6800 : 0); // summit deposit is a cost in April
+    r.cost = r.people + r.other;
+    r.ibt = r.rev - r.cost + O.interest; ytdIbt += r.ibt;
+    r.il = Math.max(0, ytdIbt) * 0.015 - ilAcc; ilAcc += r.il; // year-to-date basis, as in the books: a loss month gets its credit back (R-2026-11-01)
+    r.ni = r.ibt - r.il;
+    // cash
+    r.in = recv[i] + O.interest;
+    if (i === 2) r.in += 36000;           // Granite Peak pays the April to June invoice by check at the end of March, as it did in December
+    if (i === 3) r.in += 49500 + 85500;   // Larkspur and Tidewell, April to June
+    if (i === (inp.late ? 3 : 2)) r.in += 30000; if (i === (inp.late ? 4 : 3)) r.in += 30000; // Alder Creek: findings and final report, 30 days after acceptance
+    const run1 = (O.wage * 10 * (1 - cut * inp.cutStaff)) * (1 + O.tax[i] + O.k401) + O.gp * 10 * (1 - cut) * (1 + O.k401);
+    r.pay = 2 * run1 + O.health;
+    r.bonus = i === 2 ? O.bonusDue : 0;
+    r.vend = O.other - 5635 + O.seats + O.ai - (i === 0 ? O.credits : 0) + (O.bigPrepaid[i + 1] || 0); // bills owed at Dec 31 and Jan 31 are taken as equal; 5,635 a month of other cost is prepaid subscriptions and insurance, paid in bulk
+    r.payout = i === 3 ? inp.payout : 0; // estimate; Cal looks at it again in April
+    cash += r.in - r.pay - r.bonus - r.vend - r.payout; r.cash = cash; r.above = cash - O.floor;
+    out.push(r);
+  }
+  const s = k => out.reduce((a, r) => a + r[k], 0), low = out.reduce((a, r) => r.cash < a.cash ? r : a);
+  const below = out.find(r => r.cash < O.floor);
+  return { months: out, rev: s('rev'), cost: s('cost'), ni: s('ni'), low, below };
+}
+if (typeof module !== 'undefined') module.exports = { run };
+
+</script>
+<script>
+{
+const {H, O} = DATA, $ = id => document.getElementById(id), MO = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const k$ = x => (x < -499 ? '-$' : '$') + Math.abs(Math.round(x / 1000)).toLocaleString('en-US') + 'k';
+const d$ = x => (x < -.5 ? '-$' : '$') + Math.abs(Math.round(x)).toLocaleString('en-US');
+const D0 = {odds: 1, payout: 57000, cut: 0, cutStaff: 1, late: false}; let P = {...D0};
+const CN = ['Signed only', 'Base', 'All deals won'], CC = ['var(--bear)', 'var(--base)', 'var(--bull)'];
+const NOTE = ['Signed only: agreements on file at Dec 31, and nothing else.', 'Base: signed agreements, plus each open deal at its odds. Deals nobody has named yet are not counted.', 'All deals won: signed agreements, plus every open deal in full.'];
+const S = (n, a, t = '') => `<${n} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(' ')}>${t}</${n}>`;
+const tip = document.createElement('div'); tip.style.cssText = 'position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.4;padding:7px 10px;border-radius:4px;display:none;z-index:9;white-space:pre;max-width:90vw'; document.body.append(tip);
+const show = (e, t) => { tip.textContent = t; tip.style.display = 'block'; const w = tip.offsetWidth; tip.style.left = Math.max(6, Math.min(innerWidth - w - 6, e.clientX + 12)) + 'px'; tip.style.top = (e.clientY - tip.offsetHeight - 10 < 4 ? e.clientY + 16 : e.clientY - tip.offsetHeight - 10) + 'px'; };
+const hover = (svg, tips) => svg.querySelectorAll('[data-i]').forEach(r => { r.onpointermove = r.onpointerdown = e => show(e, tips[+r.dataset.i]); r.onpointerleave = () => tip.style.display = 'none'; });
+function frame(svg, lo, hi, step, fmt, labs, L = 54) {
+  const w = svg.clientWidth || 600, h = +svg.getAttribute('height'), T = 12, B = 26, R = 12, y = v => T + (hi - v) / (hi - lo) * (h - T - B), bw = (w - L - R) / labs.length, x = i => L + bw * (i + .5);
+  let g = ''; for (let v = lo; v <= hi + 1e-9; v += step) g += S('line', {x1: L, x2: w - R, y1: y(v), y2: y(v), stroke: Math.abs(v) < 1e-9 ? 'var(--axis)' : 'var(--rule)'}) + S('text', {x: L - 8, y: y(v) + 4, 'text-anchor': 'end'}, fmt(v));
+  const sk = w < 480 && labs.length > 8 ? 2 : 1; labs.forEach((l, i) => { if (i % sk === 0) g += S('text', {x: x(i), y: h - 6, 'text-anchor': 'middle'}, l); });
+  svg.setAttribute('viewBox', `0 0 ${w} ${h}`); return {g, x, y, bw, w, h, L, R, T, B, hit: () => labs.map((_, i) => S('rect', {x: L + bw * i, y: T, width: bw, height: h - T - B, fill: 'transparent', 'data-i': i})).join('')};
+}
+const path = (pts) => 'M' + pts.map(p => p.map(v => v.toFixed(1)).join(',')).join('L');
+const bar = (f, i, a, b, c, bwf = .56, off = 0) => { const y0 = f.y(Math.max(a, b)), hh = Math.max(1, Math.abs(f.y(a) - f.y(b))); return S('rect', {x: f.x(i) - f.bw * bwf / 2 + off, y: y0, width: f.bw * bwf, height: hh, rx: 2, fill: c}); };
+function draw() {
+  const rs = [0, 1, 2].map(o => run(O, {...P, odds: o})), R = rs[P.odds], m = R.months, sg = rs[0];
+  $('headline').textContent = R.below ? `Cash falls below the reserve floor in ${MO[R.below.m - 1]} 2027` : 'Cash stays above the reserve floor through June 2027';
+  $('lede').textContent = `Signed work covers ${Math.round(m[0].signed / m[0].cost * 100)}% of costs in January and ${Math.round(m[5].signed / m[5].cost * 100)}% by June. In this view the firm loses ${d$(-R.ni)} from January to June, and June ends with ${d$(m[5].cash)} in the bank. The floor is ${d$(O.floor)}.`;
+  $('cnote').textContent = NOTE[P.odds];
+  [0, 1, 2].forEach(i => $('c-' + i).setAttribute('aria-pressed', i === P.odds));
+  $('o-cut').textContent = Math.round(P.cut * 100) + '%'; $('i-cut').value = P.cut * 100; $('i-pay').value = P.payout; $('i-late').value = P.late ? 1 : 0;
+  $('kpis').innerHTML = [['Cash, Dec 31, 2026', d$(O.cash0), k$(O.cash0 - O.floor) + ' above the floor', 'up'], ['December net loss', d$(-H[11].ni), 'budget: profit of ' + d$(H[11].bni), 'dn'], ['Net result, January to June', d$(R.ni), k$(R.ni / 6) + ' a month on average', 'dn'], ['Cash, end of March', d$(m[2].cash), 'after ' + k$(O.bonusDue) + ' of bonuses', m[2].above < 0 ? 'dn' : 'up'], ['Cash, end of June', d$(m[5].cash), (m[5].above < 0 ? k$(-m[5].above) + ' below' : k$(m[5].above) + ' above') + ' the floor', m[5].above < 0 ? 'dn' : 'up']].map(([a, b, c, d]) => `<div class="kpi"><span>${a}</span><b>${b}</b><i class="${d}">${c}</i></div>`).join('');
+  // cash
+  { const svg = $('chCash'), act = H.slice(6).map(h => h.cash), lb = [...MO.slice(6), ...MO.slice(0, 6)], lo = Math.min(0, Math.floor(Math.min(...rs.map(r => r.low.cash)) / 250000) * 250000), f = frame(svg, lo, 1250000, 250000, v => k$(v), lb, 58); let g = f.g;
+    g += S('line', {x1: f.L, x2: f.w - f.R, y1: f.y(O.floor), y2: f.y(O.floor), stroke: 'var(--ink)', 'stroke-dasharray': '6 5', 'stroke-width': 1.5});
+    [0, 2, 1].forEach(o => { const pts = [[f.x(5), f.y(act[5])], ...rs[o].months.map((r, i) => [f.x(6 + i), f.y(r.cash)])]; g += S('path', {d: path(pts), fill: 'none', stroke: CC[o], 'stroke-width': o === P.odds ? 3.5 : 2, opacity: o === P.odds ? 1 : .75}); const e = pts[6]; g += S('circle', {cx: e[0], cy: e[1], r: 4, fill: CC[o], stroke: 'var(--pan)', 'stroke-width': 2}); });
+    g += S('path', {d: path(act.map((v, i) => [f.x(i), f.y(v)])), fill: 'none', stroke: 'var(--act)', 'stroke-width': 3}) + f.hit(); svg.innerHTML = g;
+    hover(svg, lb.map((l, i) => i < 6 ? `${l} 2026, actual\n${d$(act[i])}` : `${l} 2027\n` + [2, 1, 0].map(o => `${CN[o]}: ${d$(rs[o].months[i - 6].cash)}`).join('\n') + `\nFloor: ${d$(O.floor)}`)); }
+  { const svg = $('chGap'), hi = 400000, f = frame(svg, 0, hi, 100000, v => k$(v), MO.slice(0, 6), 58); let g = f.g; m.forEach((r, i) => { g += bar(f, i, 0, r.signed, 'var(--act)'); if (r.deals > 0) g += bar(f, i, r.signed + 2500, r.signed + 2500 + r.deals, 'var(--fc)'); });
+    g += S('path', {d: path(m.map((r, i) => [f.x(i), f.y(r.cost)])), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2}) + m.map((r, i) => S('circle', {cx: f.x(i), cy: f.y(r.cost), r: 4, fill: 'var(--ink)', stroke: 'var(--pan)', 'stroke-width': 2})).join('') + f.hit(); svg.innerHTML = g;
+    hover(svg, m.map((r, i) => `${MO[i]} 2027\nSigned work: ${d$(r.signed)}\nOpen deals: ${d$(r.deals)}\nTotal cost: ${d$(r.cost)}\nNet result: ${d$(r.ni)}`)); $('gapSub').textContent = `${CN[P.odds]}: revenue of ${d$(R.rev)} against costs of ${d$(R.cost)} over six months. Pay is most of the cost and does not fall with billed hours.`; }
+  { const svg = $('chNI'), f = frame(svg, -150000, 150000, 50000, v => k$(v), MO, 58); let g = f.g; H.forEach((h, i) => g += bar(f, i, 0, h.ni, 'var(--act)')); g += S('path', {d: path(H.map((h, i) => [f.x(i), f.y(h.bni)])), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2}) + f.hit(); svg.innerHTML = g; hover(svg, H.map((h, i) => `${MO[i]} 2026\nNet income: ${d$(h.ni)}\nBudget: ${d$(h.bni)}`)); }
+  { const svg = $('chU'), f = frame(svg, 0, 80, 20, v => v + '%', MO, 46); let g = f.g; H.forEach((h, i) => g += bar(f, i, 0, h.util * 100, 'var(--act)')); g += S('path', {d: path(H.map((h, i) => [f.x(i), f.y(h.butil * 100)])), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2}) + f.hit(); svg.innerHTML = g; hover(svg, H.map((h, i) => `${MO[i]} 2026\nBilled: ${(h.util * 100).toFixed(1)}%, ${h.hrs.toLocaleString('en-US')} hours\nBudget: ${(h.butil * 100).toFixed(1)}%, ${Math.round(h.bhrs).toLocaleString('en-US')} hours`)); }
+  const c = v => `<td>${v ? d$(v) : ''}</td>`, sum = a => a.reduce((x, y) => x + y, 0);
+  $('wt').innerHTML = `<thead><tr><th>Work</th><th>Odds</th>${MO.slice(0, 6).map(x => `<th>${x}</th>`).join('')}<th>Total</th></tr></thead><tbody>` + O.signed.map(([n, v]) => `<tr><td>${n}</td><td>Signed</td>${v.map(c).join('')}${c(sum(v))}</tr>`).join('') + `<tr class="tot"><td>Signed work</td><td></td>${m.map(r => c(r.signed)).join('')}${c(sum(m.map(r => r.signed)))}</tr>` + O.deals.map(([id, n, p, v, s, du]) => { const q = [1, 2, 3, 4, 5, 6].map(i => i >= s && i < s + du ? v / du : 0); return `<tr><td>${n} (${id})</td><td>${Math.round(p * 100)}%</td>${q.map(c).join('')}${c(sum(q))}</tr>`; }).join('') + `<tr class="tot"><td>Open deals as counted in this view</td><td></td>${m.map(r => c(r.deals)).join('')}${c(sum(m.map(r => r.deals)))}</tr></tbody>`;
+  const ni = O.pay.ni, row = (a, b, t) => `<tr${t ? ' class="tot"' : ''}><td>${a}</td><td>${b}</td></tr>`;
+  $('pt').innerHTML = '<thead><tr><th>How the policy gets there</th><th>$</th></tr></thead><tbody>' + row('2026 net income', d$(ni)) + row('70% of it', d$(ni * .7)) + row('Less tax distributions already paid', '-' + d$(O.pay.paid)) + row('Limit from profit', d$(ni * .7 - O.pay.paid)) + row('Limit from cash: above the floor, less March bonuses', d$(O.cash0 - O.floor - O.bonusDue)) + row('Policy payout: the lower limit, rounded down', '$57,000', 1) + row('Split 40 / 30 / 30', '$22,800 / $17,100 / $17,100') + row('Tax distribution due Jan 15 (40% of income is less than already paid)', '$0') + '</tbody>';
+  $('pc').innerHTML = `<thead><tr><th>${CN[P.odds]}, settings as chosen</th><th>Cash, end of March</th><th>Cash, end of June</th><th>Below the floor from</th></tr></thead><tbody>` + [[0, 'No payout'], [28000, 'Pay $28,000'], [57000, 'Pay $57,000']].map(([p, n]) => { const r = run(O, {...P, payout: p}); return `<tr${p === P.payout ? ' class="tot"' : ''}><td>${n}</td><td>${d$(r.months[2].cash)}</td><td>${d$(r.months[5].cash)}</td><td>${r.below ? MO[r.below.m - 1] : 'Not by June'}</td></tr>`; }).join('') + '</tbody>';
+  const T = (n, k, t) => `<tr${t ? ' class="tot"' : ''}><td>${n}</td>${m.map(r => `<td>${k$(r[k])}</td>`).join('')}<td>${k === 'cash' || k === 'above' ? '' : k$(sum(m.map(r => r[k])))}</td></tr>`;
+  $('mt').innerHTML = `<thead><tr><th>2027</th>${MO.slice(0, 6).map(x => `<th>${x}</th>`).join('')}<th>Total</th></tr></thead><tbody>` + T('Signed work', 'signed') + T('Open deals', 'deals') + T('Pay, benefits and bonus build-up', 'people') + T('Other costs', 'other') + T('Net result', 'ni', 1) + T('Cash from clients and interest', 'in') + T('Payroll and health premiums paid', 'pay') + T('Bonuses paid', 'bonus') + T('Vendors and AI paid', 'vend') + T('Partner payout', 'payout') + T('Cash, month end', 'cash', 1) + T('Above or below the floor', 'above') + '</tbody>';
+}
+[0, 1, 2].forEach(i => $('c-' + i).onclick = () => { P.odds = i; draw(); });
+$('i-cut').oninput = e => { P.cut = e.target.value / 100; draw(); }; $('i-pay').onchange = e => { P.payout = +e.target.value; draw(); }; $('i-late').onchange = e => { P.late = e.target.value === '1'; draw(); };
+$('reset').onclick = () => { P = {...D0}; draw(); };
+const boot = d => { if (d && d.P) P = {...D0, ...d.P}; draw(); }; window.claude?.hot?.snapshot(() => ({P}));
+if (window.claude?.hot?.ready) window.claude.hot.ready(boot); else boot(window.claude?.hot?.data);
+let lw = innerWidth; addEventListener('resize', () => { if (innerWidth !== lw) { lw = innerWidth; draw(); } });
+}
+
+</script>
+</body>
+</html>

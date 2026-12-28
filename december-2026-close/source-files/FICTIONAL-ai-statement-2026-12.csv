@@ -1,0 +1,28 @@
+field,value
+statement_id,AIS-2026-12
+vendor,Northlight AI (fictional)
+account,MacGuffin Advisory LLC - enterprise
+statement_number,NL-ST-2026-0012
+statement_date,2027-01-05
+due_date,2027-01-20
+period,2026-12-01 to 2026-12-31
+price_standard_input_per_1M,3.00
+price_standard_output_per_1M,15.00
+price_standard_cached_per_1M,0.30
+price_advanced_input_per_1M,15.00
+price_advanced_output_per_1M,75.00
+price_advanced_cached_per_1M,1.50
+credit_opening_balance,3592.80
+credit_packs_bought,0.00
+credit_pack_detail,"NL-CP-26-0003 bought 2026-07-30, 15000.00, expires 2027-07-30, remaining 1014.93"
+credit_usage_applied,2577.87
+credit_expired,0.00
+credit_closing_balance,1014.93
+usage_total_tokens_input,322883000
+usage_total_tokens_output,53352100
+usage_total_tokens_cached,99992000
+usage_total_cost,2577.87
+usage_funded_by_credit,2577.87
+overage_usage_billed,0.00
+seats_billed_next_month,21 x 35.00 = 735.00 for January 2027 (charged to card on file 2027-01-01; reference only)
+amount_due,0.00

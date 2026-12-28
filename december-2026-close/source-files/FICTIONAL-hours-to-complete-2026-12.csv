@@ -1,0 +1,4 @@
+etc_id,as_of_date,prepared_date,prepared_by,client_id,milestone_id,task,lead_worker_id,planned_finish,hours_to_complete
+ETC-2026-12-C15-01,2026-12-31,2026-12-31,E04,C15,C15-M2,Add the spare-parts items to the reorder rules,E08,2027-01-08,11.00
+ETC-2026-12-C15-02,2026-12-31,2026-12-31,E04,C15,C15-M2,Rerun stock targets with the November counts and reissue the report,E04,2027-01-13,7.00
+FOOTER,2026-12-31,2026-12-31,E04,C15,,"hours to complete at Dec 31, by task",,,18.00

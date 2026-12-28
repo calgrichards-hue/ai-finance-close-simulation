@@ -1,0 +1,4 @@
+check_no,issue_date,vendor_id,payee,vendor_bill_no,amount,cleared_date,status_at_month_end
+1216,2026-11-24,V-009,Prairie State Mutual Insurance,PSM-WC-2611,250.00,2026-12-02,cleared
+1217,2026-12-15,V-012,City of Chicago Water (fictional account),CCW-2611-5846,229.60,2026-12-22,cleared
+1218,2026-12-22,V-009,Prairie State Mutual Insurance,PSM-WC-2612,250.00,,outstanding

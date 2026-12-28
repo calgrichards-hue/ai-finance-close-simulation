@@ -1,0 +1,12 @@
+ap_id,vendor_id,vendor_bill_no,bill_date,received_date,due_date,service_period,description,coded_account,client_id,amount,paid_date,payment_ref
+AP-2026-12-001,V-015,LHP-A-2612,2026-12-01,2026-12-01,2026-12-05,2026-12,"Group health premium, December - Division A (consulting staff and partners, 18 members)",5020,,20700.00,2026-12-04,ACH auto-debit
+AP-2026-12-002,V-015,LHP-B-2612,2026-12-01,2026-12-01,2026-12-05,2026-12,"Group health premium, December - Division B (operations staff, 3 members)",6020,,3450.00,2026-12-04,ACH auto-debit
+AP-2026-12-003,V-009,PSM-WC-2612,2026-12-04,2026-12-07,2027-01-04,2026-12,"Workers compensation, December installment",6200,,250.00,2026-12-22,CHK 1218
+AP-2026-12-004,V-011,CE-1204-81102,2026-12-04,2026-12-08,2026-12-28,2026-11,"Electricity, November 2026",6100,,701.38,2026-12-22,ACH
+AP-2026-12-005,V-012,CCW-2611-5846,2026-12-07,2026-12-09,2026-12-29,2026-11,"Water and sewer, November 2026",6100,,229.60,2026-12-15,CHK 1217
+AP-2026-12-006,V-006,ARC-2026-75,2026-12-09,2026-12-10,2027-01-08,2026-12,"Monthly accounting advisory, December",6250,,1350.00,2026-12-21,ACH
+AP-2026-12-007,V-008,FMOP-2701,2026-12-14,2026-12-15,2027-01-01,2027-01,"Office rent, January 2027",1300,,15000.00,2026-12-23,ACH
+AP-2026-12-008,V-004,PT-31960,2026-12-15,2026-12-16,2027-01-14,2026-12,Office supplies,6500,,264.35,,
+AP-2026-12-009,V-005,LF-1226,2026-12-18,2026-12-21,2027-01-17,2026-12,"Internet and phone, December",6550,,486.20,,
+AP-2026-12-010,V-013,PF-2612-0581,2027-01-04,2027-01-04,2027-01-05,2026-12,"Payroll processing fees, December 2026 (three runs)",6250,,655.00,,
+AP-2026-12-011,V-002,HP-89206,2026-12-31,2027-01-05,2027-01-30,2026-12,"Legal - 2027 retainer agreements and Alder Creek statement of work, December",6250,,2650.00,,
